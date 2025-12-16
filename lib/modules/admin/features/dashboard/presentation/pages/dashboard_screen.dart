@@ -1,41 +1,28 @@
-import 'package:flutter/material.dart';
+import 'dart:typed_data';
 
-class DashboardScreen extends StatefulWidget {
+import 'package:ecomm/utils/enums/enums.dart';
+import 'package:ecomm/utils/widgets/text_field_component.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:image_picker/image_picker.dart';
+
+
+
+class DashboardScreen extends HookWidget {
   const DashboardScreen({super.key});
 
   @override
-  State<DashboardScreen> createState() => _DashboardScreenState();
-}
-
-class _DashboardScreenState extends State<DashboardScreen> {
-  @override
   Widget build(BuildContext context) {
+
+
     return Scaffold(
-      body: Center(
-        child: Text("Home"),
-      ),
+      appBar: AppBar(centerTitle: false, title: Text("Dashboard"),),
+      body: Text("Dashboard")
     );
   }
 }
 
 
-class ProductsScreen extends StatefulWidget {
-  const ProductsScreen({super.key});
-
-  @override
-  State<ProductsScreen> createState() => _ProductsScreenState();
-}
-
-class _ProductsScreenState extends State<ProductsScreen> {
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      body: Center(
-        child: Text("Cart"),
-      ),
-    );
-  }
-}
 
 
 class UsersScreen extends StatefulWidget {
@@ -50,7 +37,7 @@ class _UsersScreenState extends State<UsersScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
-        child: Text("Product"),
+        child: Text("Users"),
       ),
     );
   }

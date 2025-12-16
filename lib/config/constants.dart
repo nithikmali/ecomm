@@ -2,9 +2,9 @@
 class AppUrl {
   // static const String url = "http://10.0.10.151:7002"; // LOCAL Pushpendra
   // static const String url = "http://10.5.1.150:7001"; // LOCAL Daksh
-  static const String url = 'https://flutter.teamwoodenstreet.com';  // live Api v1
+  static const String url = 'http://localhost:7001';  // live Api v1
   // static const String url = 'https://apiv1.teamwoodenstreet.com';  // beta Api v1
-  static const String baseUrl = '$url/api/v1';
+  static const String baseUrl = '$url/api';
   // static const String php = 'http://10.0.10.226/woodenstreet-web/index.php?route=api/api_flutter29';  // LOCAL Himanshu PHP
   static const String php = 'https://beta.woodenstreet.com/index.php?route=api/api_flutter_node';  // live php beta PHP
 // static const String php = 'http://10.4.1.9/testws/index.php?route=api/api_flutter29';  // testing PHP
