@@ -44,14 +44,21 @@ class NetworkServicesApi implements BaseApiServices {
   // ---------------------------------------------------------------------------
 
   @override
-  Future<dynamic> getApi(String url) async {
+  Future<dynamic> getApi(
+      String url, {
+        Map<String, dynamic>? queryParameters,
+      }) async {
     try {
-      final response = await _dio.get(url);
+      final response = await _dio.get(
+        url,
+        queryParameters: queryParameters,
+      );
       return _handleResponse(response);
     } on DioException catch (e) {
       throw _handleDioError(e);
     }
   }
+
 
   @override
   Future<dynamic> postApi(String url, dynamic data) async {

@@ -5,6 +5,7 @@ import 'package:ecomm/features/auth/domain/usecases/auth_use_cases.dart';
 import 'package:ecomm/features/auth/domain/usecases/verify_use_case.dart';
 import 'package:ecomm/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:ecomm/modules/admin/features/product/data/datasource/admin_product_remote_data_source.dart';
+import 'package:ecomm/modules/admin/features/product/domain/usecases/admin_get_products_use_case.dart';
 import 'package:ecomm/modules/admin/features/product/domain/usecases/admin_product_create_product_use_case.dart';
 import 'package:ecomm/modules/admin/features/product/domain/usecases/admin_product_generate_s3_signed_url_use_case.dart';
 import 'package:ecomm/modules/admin/features/product/domain/usecases/admin_product_use_cases.dart';
@@ -108,12 +109,14 @@ Future<void> init() async {
   sl.registerLazySingleton(
         () => AdminProductGenerateS3SignedUrlUseCase(adminProductRepositoryImpl: sl<AdminProductRepositoryImpl>())
   );
+  sl.registerLazySingleton(() => AdminGetProductsUseCase(adminProductRepositoryImpl: sl<AdminProductRepositoryImpl>()));
 
 
   sl.registerLazySingleton(
         () => AdminProductUseCases(
             adminProductGenerateS3SignedUrlUseCase: sl<AdminProductGenerateS3SignedUrlUseCase>(),
-            adminProductCreateProductUseCase: sl<AdminProductCreateProductUseCase>()
+            adminProductCreateProductUseCase: sl<AdminProductCreateProductUseCase>(),
+          adminGetProductsUseCase: sl<AdminGetProductsUseCase>()
     ),
   );
 

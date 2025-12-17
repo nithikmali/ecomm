@@ -39,7 +39,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
 
@@ -55,7 +55,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -67,7 +67,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -79,7 +79,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -94,7 +94,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -105,7 +105,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w500,
     fontFamily: fontFamily,
   );
@@ -116,7 +116,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w600,
     fontFamily: fontFamily,
   );
@@ -127,7 +127,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w700,
     fontFamily: fontFamily,
   );
@@ -142,7 +142,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -153,7 +153,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w500,
     fontFamily: fontFamily,
   );
@@ -164,7 +164,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w600,
     fontFamily: fontFamily,
   );
@@ -175,7 +175,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w700,
     fontFamily: fontFamily,
   );
@@ -190,7 +190,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -201,7 +201,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w500,
     fontFamily: fontFamily,
   );
@@ -212,7 +212,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w600,
     fontFamily: fontFamily,
   );
@@ -223,7 +223,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: FontWeight.w700,
     fontFamily: fontFamily,
   );
@@ -238,7 +238,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -253,7 +253,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -268,7 +268,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );
@@ -280,7 +280,7 @@ class AppTextStyles extends TextStyle {
     super.decoration,
     String fontFamily = 'PanagramMedium',
   }) : super(
-    fontSize: size.sp,
+    fontSize: size,
     fontWeight: weight,
     fontFamily: fontFamily,
   );

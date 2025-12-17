@@ -1,5 +1,7 @@
 import 'dart:async';
+import 'dart:math';
 import 'dart:typed_data';
+import 'package:ecomm/modules/admin/features/product/domain/entity/admin_product_entity.dart';
 import 'package:ecomm/modules/admin/features/product/domain/usecases/admin_product_use_cases.dart';
 import 'package:ecomm/services/session_manager.dart';
 import 'package:ecomm/utils/bloc/api_state.dart';
@@ -23,11 +25,12 @@ class AdminProductBloc extends Bloc<AdminProductEvent, AdminProductState> {
   }) : super(AdminProductState(
     createProductResponse: ApiState.initial(),
     uploadedImages: [],
-    uploadingImages: {},
+    uploadingImages: {}, adminProductList: ApiState.initial(),
   )) {
     on<UploadProductImages>(_uploadProductImages);
     on<CreateProductByAdmin>(_createProduct);
     on<RemoveUploadedImage>(_removeUploadedImage);
+    on<GetProductsByAdmin>(_onGetProductsByAdmin);
   }
 
   /// Upload images to S3 immediately when selected
@@ -208,6 +211,34 @@ class AdminProductBloc extends Bloc<AdminProductEvent, AdminProductState> {
 
     } catch (e) {
       createLog("AdminProductBloc - Error while _createProduct ${e.toString()}");
+      emit(state.copyWith(
+        createProductResponse: ApiState.error(e.toString()),
+      ));
+    }
+  }
+
+  Future<void> _onGetProductsByAdmin(GetProductsByAdmin event, Emitter<AdminProductState> emit) async {
+    try{
+      emit(state.copyWith(adminProductList: ApiState.initial()));
+
+      final data = {
+        "limit" : event.limit,
+        "page" : event.page
+      };
+      final result = await adminProductUseCases.adminGetProductsUseCase.call(data);
+      result.fold(
+              (success){
+                emit(state.copyWith(adminProductList: ApiState.success(success.data!)));
+              },
+              (error){
+                emit(state.copyWith(
+                  adminProductList: ApiState.error(error.message),
+                ));
+              }
+              );
+
+    } catch(e) {
+      createLog("AdminProductBloc - Error while _onGetProductsByAdmin ${e.toString()}");
       emit(state.copyWith(
         createProductResponse: ApiState.error(e.toString()),
       ));

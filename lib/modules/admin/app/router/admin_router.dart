@@ -1,3 +1,4 @@
+import 'package:ecomm/modules/admin/features/product/domain/entity/admin_product_entity.dart';
 import 'package:ecomm/modules/admin/features/product/domain/usecases/admin_product_use_cases.dart';
 import 'package:ecomm/modules/admin/features/product/presentation/bloc/admin_product_bloc.dart';
 import 'package:ecomm/modules/admin/features/product/presentation/pages/admin_add_product_screen.dart';
@@ -11,6 +12,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../../utils/di/service_locator.dart';
 import '../../features/dashboard/presentation/pages/dashboard_screen.dart';
+import '../../features/product/presentation/pages/admin_edit_product_screen.dart';
 import '../shells/admin_shell.dart';
 
 class AdminRouter {
@@ -88,17 +90,16 @@ class AdminRouter {
                       path: 'edit/:id',
                       name: AdminRoutes.editProduct,
                       builder: (context, state) {
-                        // This screen can now use BlocBuilder or BlocListener
-                        final id = state.pathParameters['id']!;
-                        return AdminProductScreen();
+                        final data = GoRouterState.of(context).extra as Map<String, dynamic>;
+                        final product = data['product'] as AdminProductEntity;
+                        return AdminEditProductScreen(product: product);
                       },
                     ),
                     GoRoute(
                       path: 'create',
                       name:  AdminRoutes.addProduct,
                       builder: (context, state) {
-                        // This screen can now use BlocBuilder or BlocListener
-                        // final id = state.pathParameters['id'];
+
                         return AdminAddProductScreen();
                       },
                     ),

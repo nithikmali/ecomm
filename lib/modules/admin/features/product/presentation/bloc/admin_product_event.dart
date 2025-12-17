@@ -40,3 +40,10 @@ class CreateProductByAdmin extends AdminProductEvent {
     required this.isActive,
   });
 }
+
+class GetProductsByAdmin extends AdminProductEvent {
+  final int limit;
+  final int page;
+
+  GetProductsByAdmin(this.limit, this.page);
+}
